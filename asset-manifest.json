@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/react_movies/static/css/main.e8f884c7.css",
+    "main.js": "/react_movies/static/js/main.0ab9723c.js",
+    "static/media/logo.svg": "/react_movies/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/react_movies/index.html",
+    "main.e8f884c7.css.map": "/react_movies/static/css/main.e8f884c7.css.map",
+    "main.0ab9723c.js.map": "/react_movies/static/js/main.0ab9723c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e8f884c7.css",
+    "static/js/main.0ab9723c.js"
+  ]
+}
